@@ -1,0 +1,12 @@
+flask
+numpy
+pandas
+pillow
+pi-heif
+scikit-learn
+torch
+ultralytics
+requests
+matplotlib
+huggingface_hub
+pyarrow

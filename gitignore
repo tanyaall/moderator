@@ -1,0 +1,7 @@
+data/
+logs/
+models/lstm.pt
+models/vocab.pkl
+*.pt
+__pycache__/
+.ipynb_checkpoints/
